@@ -68,19 +68,7 @@ For InST, we use the released `modern` embedding for all 900 pairs.
 
 The selected match determines which feature to inject. Its original cosine similarity determines the injection strength.
 
-<details>
-<summary><strong>Implementation and default settings</strong></summary>
 
-Use [inference.py](inference.py) for the full pipeline. It loads [CAM](c2style/cam.py) and [PCM](c2style/pcm.py) from the local `c2style/` package, then calls [outer_transfer.py](outer_transfer.py) to carry matches between rounds. The lower-level [run.py](run.py) uses different defaults.
-
-| Component | Implementation | Settings in `inference.py` |
-|:--|:--|:--|
-| CAM | [Candidate refinement](FFM/reuse_matching.py) | 10 neighbors, 8 candidates, reuse penalty 0.05 |
-| PCM | [Position cost](FFM/matching.py) | `lambda_pos = 0.05` |
-| Latent consistency | [Spatial constraint](c2style/spatial_position_loss.py) | `spatial_lambda = 1.0` |
-| Generation | [Sampling and injection](run.py) | Seed 22, 50 DDIM steps, cosine thresholds 0.40 and 0.55 |
-
-</details>
 
 ## Quick start
 
