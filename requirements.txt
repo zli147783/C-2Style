@@ -1,0 +1,26 @@
+# Inference dependencies pinned to the versions in the README environment.
+# Install after the CUDA binaries in environment.yml.
+# Unused CLI tools (including llmpm, which conflicts with Hub 0.16.4) are omitted.
+accelerate==0.20.3
+antlr4-python3-runtime==4.9.3
+clip @ git+https://github.com/openai/CLIP.git@d05afc436d78f1c48dc0dbf8e5980a9d471f35f6
+diffusers==0.15.0
+einops==0.8.2
+ftfy==6.3.1
+huggingface-hub==0.16.4
+kornia==0.6.12
+lightning-utilities==0.10.1
+matplotlib==3.7.5
+numpy==1.26.4
+omegaconf==2.3.0
+pillow==11.1.0
+psutil==7.2.2
+pytorch-lightning==1.9.5
+pyyaml==6.0.3
+safetensors==0.4.5
+setuptools==80.10.2
+taming-transformers @ git+https://github.com/CompVis/taming-transformers.git@3ba01b241669f5ade541ce990f7650a3b8f65318
+tokenizers==0.13.3
+torchmetrics==0.11.4
+tqdm==4.67.3
+transformers==4.30.2

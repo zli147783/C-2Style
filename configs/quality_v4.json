@@ -1,0 +1,9 @@
+{
+  "max_steps": 4,
+  "content_relative_allowance": 0.35,
+  "content_absolute_allowance": 0.075,
+  "structure_relative_allowance": 0.35,
+  "structure_absolute_allowance": 0.015,
+  "min_style_gain": 0.02,
+  "continuation_style_gain": 0.05
+}

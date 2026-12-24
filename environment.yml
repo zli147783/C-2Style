@@ -1,0 +1,22 @@
+# Portable equivalent of the README manual setup.
+# Keep PyTorch, NumPy/MKL, and the matching xformers binary managed by Conda.
+name: c2style
+channels:
+  - pytorch
+  - nvidia
+  - xformers
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch=1.13.1
+  - torchvision=0.14.1
+  - torchaudio=0.13.1
+  - pytorch-cuda=11.7
+  - xformers=0.0.22.post7=py310_cu11.7.1_pyt1.13.1
+  - mkl=2023.1.0
+  - intel-openmp=2023.1.0
+  - numpy=1.26.4
+  - numpy-base=1.26.4
+  - pip
+  - pip:
+      - -r requirements.txt
